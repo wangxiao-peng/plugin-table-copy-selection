@@ -1,0 +1,14 @@
+﻿{
+  "extends": "../../../../tsconfig.json",
+  "compilerOptions": {
+    "allowJs": false
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "dist",
+    "src/**/__tests__/**",
+    "src/**/__e2e__/**"
+  ]
+}

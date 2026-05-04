@@ -1,0 +1,18 @@
+{
+  "Table copy selection": "表格复制选区",
+  "Enable table copy selection": "启用表格复制选区",
+  "Enable free selection": "启用自由选区",
+  "Enable context menu": "启用右键菜单",
+  "Enable copy row": "启用复制整行",
+  "Enable copy column": "启用复制整列",
+  "Exclude action column": "排除操作列",
+  "Cell separator": "列分隔符",
+  "Row separator": "行分隔符",
+  "Clear selection on Esc": "按 Esc 清空选区",
+  "Copy": "复制",
+  "Copy row": "复制整行",
+  "Copy column": "复制整列",
+  "Copied": "已复制",
+  "Copy failed": "复制失败",
+  "No active selection": "当前没有可复制的选区"
+}

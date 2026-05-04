@@ -1,0 +1,18 @@
+{
+  "Table copy selection": "Table copy selection",
+  "Enable table copy selection": "Enable table copy selection",
+  "Enable free selection": "Enable free selection",
+  "Enable context menu": "Enable context menu",
+  "Enable copy row": "Enable copy row",
+  "Enable copy column": "Enable copy column",
+  "Exclude action column": "Exclude action column",
+  "Cell separator": "Cell separator",
+  "Row separator": "Row separator",
+  "Clear selection on Esc": "Clear selection on Esc",
+  "Copy": "Copy",
+  "Copy row": "Copy row",
+  "Copy column": "Copy column",
+  "Copied": "Copied",
+  "Copy failed": "Copy failed",
+  "No active selection": "No active selection"
+}
